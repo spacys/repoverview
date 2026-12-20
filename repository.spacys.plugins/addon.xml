@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<addon id="repository.spacys.plugins" name="Spacy's Repository" provider-name="spacy" version="0.0.3">
+<addon id="repository.spacys.plugins" name="Spacy's Repository" provider-name="spacy" version="0.0.4">
 	<extension name="Spacy's Repository" point="xbmc.addon.repository">
 		<dir>
 			<info compressed="false">https://raw.githubusercontent.com/spacys/mediathek/master/addons.xml</info>
